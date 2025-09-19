@@ -11,6 +11,7 @@ export default function ChangeColorApp() {
       <Button title="Light Blue" onPress={() => setBgColor('lightblue')} />
       <Button title="Light Green" onPress={() => setBgColor('#90ee90')} />
     </View>
+    
   );
 }
 
